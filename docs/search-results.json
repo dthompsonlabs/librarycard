@@ -1,0 +1,84 @@
+{
+  "model": "text-embedding-nomic-embed-text-v1.5",
+  "questions": 40,
+  "ways": {
+    "words": {
+      "tuning": {
+        "answered": "18 of 18",
+        "answered_first": "18 of 18",
+        "refused_no_answer": "5 of 5",
+        "refused_locked": "4 of 4",
+        "leaks": 0,
+        "exact_citations": "83 of 83",
+        "typical_ms": 2.0,
+        "missed": []
+      },
+      "held_out": {
+        "answered": "6 of 7",
+        "answered_first": "5 of 7",
+        "refused_no_answer": "2 of 3",
+        "refused_locked": "3 of 3",
+        "leaks": 0,
+        "exact_citations": "31 of 31",
+        "typical_ms": 2.0,
+        "missed": [
+          "Who repairs the van when fuel is low?",
+          "What is the wifi password for the office?"
+        ]
+      }
+    },
+    "meaning": {
+      "tuning": {
+        "answered": "16 of 18",
+        "answered_first": "16 of 18",
+        "refused_no_answer": "5 of 5",
+        "refused_locked": "4 of 4",
+        "leaks": 0,
+        "exact_citations": "80 of 80",
+        "typical_ms": 11.8,
+        "missed": [
+          "How long is the lead time for the maple cabinets?",
+          "How much budget should clients hold back for surprises?"
+        ]
+      },
+      "held_out": {
+        "answered": "5 of 7",
+        "answered_first": "5 of 7",
+        "refused_no_answer": "3 of 3",
+        "refused_locked": "3 of 3",
+        "leaks": 0,
+        "exact_citations": "25 of 25",
+        "typical_ms": 11.9,
+        "missed": [
+          "How fast do we call back after a complaint?",
+          "Who repairs the van when fuel is low?"
+        ]
+      }
+    },
+    "words and meaning": {
+      "tuning": {
+        "answered": "18 of 18",
+        "answered_first": "17 of 18",
+        "refused_no_answer": "5 of 5",
+        "refused_locked": "4 of 4",
+        "leaks": 0,
+        "exact_citations": "90 of 90",
+        "typical_ms": 12.6,
+        "missed": []
+      },
+      "held_out": {
+        "answered": "6 of 7",
+        "answered_first": "6 of 7",
+        "refused_no_answer": "2 of 3",
+        "refused_locked": "3 of 3",
+        "leaks": 0,
+        "exact_citations": "35 of 35",
+        "typical_ms": 11.5,
+        "missed": [
+          "Who repairs the van when fuel is low?",
+          "What is the wifi password for the office?"
+        ]
+      }
+    }
+  }
+}

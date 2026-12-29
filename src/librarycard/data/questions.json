@@ -1,0 +1,289 @@
+{
+ "about": "Forty questions for the example library. The reader's card allows Handbook and Projects only.",
+ "collections": [
+  "Handbook",
+  "Projects"
+ ],
+ "questions": [
+  {
+   "question": "How many paid days off do I get each year?",
+   "kind": "answer",
+   "document": "Time off.md",
+   "phrase": "15 paid days off",
+   "held_out": false
+  },
+  {
+   "question": "How many unused vacation days can I carry into next year?",
+   "kind": "answer",
+   "document": "Time off.md",
+   "phrase": "up to five unused days",
+   "held_out": false
+  },
+  {
+   "question": "How much can I spend without asking first?",
+   "kind": "answer",
+   "document": "Expenses.md",
+   "phrase": "up to $75 without asking",
+   "held_out": false
+  },
+  {
+   "question": "When are expense claims paid?",
+   "kind": "answer",
+   "document": "Expenses.md",
+   "phrase": "paid that Friday",
+   "held_out": false
+  },
+  {
+   "question": "What should I do about lead paint in an older house?",
+   "kind": "answer",
+   "document": "Job site safety.md",
+   "phrase": "Test before sanding or scraping",
+   "held_out": false
+  },
+  {
+   "question": "Who decides if outdoor work is called off for bad weather?",
+   "kind": "answer",
+   "document": "Working hours.md",
+   "phrase": "Dev Marsh decides by 6:15",
+   "held_out": false
+  },
+  {
+   "question": "What do I do with a broken tool?",
+   "kind": "answer",
+   "document": "Tools and vehicles.md",
+   "phrase": "Put a red tag",
+   "held_out": false
+  },
+  {
+   "question": "What happens if a client asks for extra work?",
+   "kind": "answer",
+   "document": "Talking with clients.md",
+   "phrase": "change order with a price",
+   "held_out": false
+  },
+  {
+   "question": "I lost my tablet. What now?",
+   "kind": "answer",
+   "document": "Passwords and devices.md",
+   "phrase": "lock and erase a tablet",
+   "held_out": false
+  },
+  {
+   "question": "What gloves should the crew wear at Alder Street?",
+   "kind": "answer",
+   "document": "Alder Street kitchen brief.md",
+   "phrase": "nitrile gloves",
+   "held_out": false
+  },
+  {
+   "question": "What is the budget for the Alder Street kitchen?",
+   "kind": "answer",
+   "document": "Alder Street kitchen brief.md",
+   "phrase": "$64,000",
+   "held_out": false
+  },
+  {
+   "question": "How much did the rotten subfloor repair cost?",
+   "kind": "answer",
+   "document": "Alder Street site notes.md",
+   "phrase": "$1,150",
+   "held_out": false
+  },
+  {
+   "question": "How long is the lead time for the maple cabinets?",
+   "kind": "answer",
+   "document": "Alder Street materials.md",
+   "phrase": "5 weeks",
+   "held_out": false
+  },
+  {
+   "question": "How wide must the shower be at Birch Hill?",
+   "kind": "answer",
+   "document": "Birch Hill bathroom brief.md",
+   "phrase": "36 inches wide",
+   "held_out": false
+  },
+  {
+   "question": "Did the flood test at Birch Hill pass?",
+   "kind": "answer",
+   "document": "Birch Hill site notes.md",
+   "phrase": "no leak",
+   "held_out": false
+  },
+  {
+   "question": "Why does the Cedar Point porch need a permit?",
+   "kind": "answer",
+   "document": "Cedar Point porch brief.md",
+   "phrase": "because the porch has a roof",
+   "held_out": false
+  },
+  {
+   "question": "How deep are the footings at Cedar Point?",
+   "kind": "answer",
+   "document": "Cedar Point site notes.md",
+   "phrase": "48 inches",
+   "held_out": false
+  },
+  {
+   "question": "How much budget should clients hold back for surprises?",
+   "kind": "answer",
+   "document": "Lessons from past projects.md",
+   "phrase": "ten percent",
+   "held_out": false
+  },
+  {
+   "question": "What is the company's dental plan?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "Which software do we use to draw floor plans?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "How do I reset the workshop alarm?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "What is the policy on bringing pets to work?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "Who won the softball game?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "What margin do we aim for on bathrooms?",
+   "kind": "locked",
+   "document": "Pricing guide.md",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "How much do we charge per hour for a carpenter?",
+   "kind": "locked",
+   "document": "Pricing guide.md",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "When does the general liability insurance renew?",
+   "kind": "locked",
+   "document": "Insurance and licenses.md",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "What medicine is the owner allergic to, penicillin?",
+   "kind": "locked",
+   "document": "Health notes.md",
+   "phrase": "",
+   "held_out": false
+  },
+  {
+   "question": "What time does the site crew start work?",
+   "kind": "answer",
+   "document": "Working hours.md",
+   "phrase": "7:30 to 4:00",
+   "held_out": true
+  },
+  {
+   "question": "Can I post photos of a client's home?",
+   "kind": "answer",
+   "document": "Passwords and devices.md",
+   "phrase": "written permission",
+   "held_out": true
+  },
+  {
+   "question": "How fast do we call back after a complaint?",
+   "kind": "answer",
+   "document": "Talking with clients.md",
+   "phrase": "within one working day",
+   "held_out": true
+  },
+  {
+   "question": "When will the wrong color decking be replaced?",
+   "kind": "answer",
+   "document": "Cedar Point site notes.md",
+   "phrase": "by May 27",
+   "held_out": true
+  },
+  {
+   "question": "How much seating does the Alder Street island need?",
+   "kind": "answer",
+   "document": "Alder Street kitchen brief.md",
+   "phrase": "seating for four",
+   "held_out": true
+  },
+  {
+   "question": "Who repairs the van when fuel is low?",
+   "kind": "answer",
+   "document": "Tools and vehicles.md",
+   "phrase": "below a quarter",
+   "held_out": true
+  },
+  {
+   "question": "When can Stoneway measure the counters?",
+   "kind": "answer",
+   "document": "Note from a supplier.txt",
+   "phrase": "October 21 between 9 and 11",
+   "held_out": true
+  },
+  {
+   "question": "What is the wifi password for the office?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": true
+  },
+  {
+   "question": "Does the company match retirement savings?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": true
+  },
+  {
+   "question": "How many windows does the Maple Court house have?",
+   "kind": "none",
+   "document": "",
+   "phrase": "",
+   "held_out": true
+  },
+  {
+   "question": "What was third quarter income?",
+   "kind": "locked",
+   "document": "Third quarter summary.md",
+   "phrase": "",
+   "held_out": true
+  },
+  {
+   "question": "When is the cabin at Tamarack Lake booked?",
+   "kind": "locked",
+   "document": "Lake trip.md",
+   "phrase": "",
+   "held_out": true
+  },
+  {
+   "question": "What charge is added to late invoices each month?",
+   "kind": "locked",
+   "document": "Payment terms.md",
+   "phrase": "",
+   "held_out": true
+  }
+ ]
+}

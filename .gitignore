@@ -1,0 +1,35 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data
+*.db
+*.db-*
+data/
+
+# But keep the files that ship with the package
+!src/librarycard/data/
+
+# Private planning notes and assistant instructions
+.private/
+AGENTS.md
+PLAN.md
+CLAUDE.md
+.claude/
+
+# Build output
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+node_modules/
+src/librarycard/static/
+playwright-report/
+test-results/
+*.private.mjs
