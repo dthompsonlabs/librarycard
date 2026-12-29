@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import re
-import subprocess
+import subprocess  # nosec B404 - runs only this app's own PDF reader
 import sys
 from dataclasses import dataclass
 
